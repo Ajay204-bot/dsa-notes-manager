@@ -5,7 +5,7 @@ This project is designed to make **learning, revising, and tracking DSA problems
 
 ---
 
-## 🚀 Motivation
+##  Motivation
 
 > *"Consistency beats talent when talent doesn’t stay consistent."*
 
@@ -18,16 +18,16 @@ This website helps you:
 
 ---
 
-## ✨ Features
+##  Features
 
-### 🏠 Landing Page
+###  Landing Page
 - Motivational speech to encourage consistent practice
 - Displays **total number of saved notes**
 - Global **search bar** to quickly find problems
 
 ---
 
-### ➕ Create New Note
+###  Create New Note
 When you click **New Note**, a dedicated page opens with the following fields:
 
 - **Problem Title**
@@ -40,7 +40,7 @@ When you click **New Note**, a dedicated page opens with the following fields:
 - **Time Complexity**
 - **Space Complexity**
 
-💾 Saving the note automatically adds it to the homepage.
+ Saving the note automatically adds it to the homepage.
 
 ---
 
@@ -51,29 +51,29 @@ Each saved problem appears as a **card** displaying:
 - Difficulty
 
 Each card includes actions:
-- 👁 **View**
-- ✏️ **Edit**
-- 🗑 **Delete**
+-  **View**
+-  **Edit**
+-  **Delete**
 
 ---
 
-### 🔍 Search Functionality
+###  Search Functionality
 - Search notes by **problem name**
 - Instant filtering for fast access
 
 ---
 
-### 👁 View Note Page
+###  View Note Page
 When you click **View**, a new page opens with:
 
-#### 🔹 Header Section
+####  Header Section
 - Problem Title
 - Difficulty
 - Topics
 - Time Complexity
 - Space Complexity
 
-#### 🔹 Content Section (Tabbed View)
+####  Content Section (Tabbed View)
 You can switch between:
 - **Overview**
 - **Approach**
@@ -84,7 +84,7 @@ Each section dynamically displays its content for focused revision.
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Frontend:** React.js
 - **Styling:** CSS
