@@ -1,70 +1,94 @@
-# Getting Started with Create React App
+# 📘 DSA Notes & Problem Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A personal **Data Structures & Algorithms (DSA) notes manager** that helps you organize, search, and revise problems efficiently.  
+This project is designed to make **learning, revising, and tracking DSA problems simple and motivating**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Motivation
 
-### `npm start`
+> *"Consistency beats talent when talent doesn’t stay consistent."*
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Solving DSA problems is not enough — **documenting your thinking** is what builds mastery.  
+This website helps you:
+- Capture problem-solving approaches
+- Revisit edge cases
+- Track complexity analysis
+- Quickly revise before interviews
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## ✨ Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🏠 Landing Page
+- Motivational speech to encourage consistent practice
+- Displays **total number of saved notes**
+- Global **search bar** to quickly find problems
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### ➕ Create New Note
+When you click **New Note**, a dedicated page opens with the following fields:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Problem Title**
+- **Topics** (e.g., Array, String, Stack, DP, Graph)
+- **Difficulty** (Easy / Medium / Hard)
+- **Problem Overview**
+- **Approach**
+- **Edge Cases**
+- **Use Cases**
+- **Time Complexity**
+- **Space Complexity**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+💾 Saving the note automatically adds it to the homepage.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🗂 Notes Dashboard
+Each saved problem appears as a **card** displaying:
+- Problem title
+- Topics
+- Difficulty
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Each card includes actions:
+- 👁 **View**
+- ✏️ **Edit**
+- 🗑 **Delete**
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 🔍 Search Functionality
+- Search notes by **problem name**
+- Instant filtering for fast access
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 👁 View Note Page
+When you click **View**, a new page opens with:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+#### 🔹 Header Section
+- Problem Title
+- Difficulty
+- Topics
+- Time Complexity
+- Space Complexity
 
-### Code Splitting
+#### 🔹 Content Section (Tabbed View)
+You can switch between:
+- **Overview**
+- **Approach**
+- **Edge Cases**
+- **Use Cases**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Each section dynamically displays its content for focused revision.
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🛠 Tech Stack
 
-### Making a Progressive Web App
+- **Frontend:** React.js
+- **Styling:** CSS
+- **State Management:** React Hooks
+- **Routing:** React Router
+- **Storage:** Local Storage (can be extended to backend later)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
