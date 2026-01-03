@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/dsa-notes-manager/static/css/main.df53a180.css",
+    "main.js": "/dsa-notes-manager/static/js/main.86699e5e.js",
+    "index.html": "/dsa-notes-manager/index.html",
+    "main.df53a180.css.map": "/dsa-notes-manager/static/css/main.df53a180.css.map",
+    "main.86699e5e.js.map": "/dsa-notes-manager/static/js/main.86699e5e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df53a180.css",
+    "static/js/main.86699e5e.js"
+  ]
+}
